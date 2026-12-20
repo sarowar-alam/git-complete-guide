@@ -245,3 +245,24 @@ git stash pop
 
 `stash pop` = apply stash + remove it from the stash list  
 `stash apply` = apply stash but KEEP it in the stash list (useful if you want to apply the same stash to multiple branches)
+
+---
+
+**21. Pull request templates**
+
+A Markdown file at `.github/pull_request_template.md` on the default branch. GitHub pre-fills the description of every new PR with it (extra templates go in `.github/PULL_REQUEST_TEMPLATE/` and are chosen with `?template=name.md`).
+
+It can only **guide** authors; it cannot block anything, and people can delete the text. To make a rule mandatory, use branch protection: required approvals, CODEOWNERS review and required status checks.
+
+---
+
+**22. Introducing AI-assisted PR review safely**
+
+Introduce it as an advisory first pass, not a gate:
+- Authors request AI review on a **draft** PR, triage every comment (apply, dismiss with a reason) and then request a human reviewer
+- Keep human approvals, CODEOWNERS and CI required, because AI cannot approve and can miss problems
+- Disclose AI use in the PR template; keep PRs small; never paste secrets or proprietary code into unapproved tools
+
+Trust it for: summaries, naming and style nits, obvious local bugs, missing edge-case test hints.
+
+Checked by humans: security and authorisation logic, business rules and requirements, hallucinated APIs or packages, test quality, migrations and config, licensing, cross-file impact. Remember that "no comments" is not "no problems".

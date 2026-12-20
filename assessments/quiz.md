@@ -1,4 +1,4 @@
-# Quiz — 50 Questions
+# Quiz — 55 Questions
 
 Choose the best answer for each question. Answers in [answers/assessment-solutions/quiz-answers.md](../answers/assessment-solutions/quiz-answers.md).
 
@@ -469,6 +469,53 @@ Choose the best answer for each question. Answers in [answers/assessment-solutio
 - B) Accidentally deleted files in the working directory
 - C) Commits you thought were lost after `git reset --hard`
 - D) Network errors during push
+
+---
+
+## PR Templates & AI-Assisted Review (Q51–Q55)
+
+**Q51.** Where must a default pull request template live for GitHub to pre-fill new PRs?
+
+- A) `.git/hooks/pull_request.md`
+- B) `.github/pull_request_template.md` on the default branch
+- C) `templates/pr.txt` on any branch
+- D) `.gitignore`
+
+---
+
+**Q52.** Which commit message signals a breaking change and a MAJOR version bump under Conventional Commits and SemVer?
+
+- A) `fix: correct typo in login`
+- B) `feat: add dark mode`
+- C) `feat!: remove v1 login endpoint`
+- D) `chore: bump version`
+
+---
+
+**Q53.** A branch has "Require 1 approval" enabled. An AI reviewer leaves comments on the PR and no human has reviewed it. Can the PR merge?
+
+- A) No, AI review does not count as the required human approval
+- B) Yes, if the AI found no problems
+- C) Yes, if CI passes
+- D) Yes, if the author enables AI approval
+
+---
+
+**Q54.** An AI reviewer posts no comments on your PR. What is the correct conclusion?
+
+- A) The code is safe to merge
+- B) Tests are no longer needed
+- C) Security has been verified
+- D) Nothing can be concluded: still review manually and rely on required CI checks
+
+---
+
+**Q55.** Which AI suggestion most needs to be verified before you accept it?
+
+- A) Rename a variable for clarity
+- B) "Use `list.sumBy('price')`" (a method you have never seen)
+- C) Add a blank line between functions
+- D) Fix a typo in a comment
 
 ---
 

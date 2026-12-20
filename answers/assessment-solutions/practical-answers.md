@@ -301,6 +301,22 @@ git push origin --delete release/v1.0.0
 
 ---
 
+### S21 — The AI-Approved PR
+
+**(a)** No. "Looks good" from an AI plus green CI proves very little: CI only checks what the tests assert, and here the test asserts almost nothing.
+
+**(b)** Human reviewer checks:
+1. **Business rule:** `percent` above 50 (and below 0) must be rejected, per the README.
+2. **Test quality:** tests must assert exact values and the error case, not just "not undefined".
+3. **Requirement fit:** confirm the behaviour matches the ticket, not just that the code runs.
+4. **Hidden risks:** run it locally (`git fetch origin pull/N/head`), look for callers, secrets and invented APIs.
+
+**(c)** "Require a pull request before merging" with **required approvals** (a human must approve), "Require review from Code Owners", and **required status checks**. AI comments are advisory and satisfy none of these.
+
+**(d)** An "AI assistance" section (which tool, for what, and "I understood every generated line"), plus a checklist item such as "Tests assert specific values and edge cases" and "Behaviour matches the stated requirement".
+
+---
+
 ## Troubleshooting Answers
 
 ### T1

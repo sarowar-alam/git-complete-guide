@@ -87,6 +87,18 @@ Two full days. Each session is 90 minutes.
 
 ---
 
+## Optional Extension Session (60 min) — PR Templates & AI Review
+
+| Time | Activity |
+|------|----------|
+| 0:00 | [docs/12 — PR templates section](../docs/12-git-best-practices.md#pull-request-templates) and conventional commit breaking changes |
+| 0:10 | [docs/14 — AI-Assisted PR Review](../docs/14-ai-assisted-pr-review.md) — trust vs verify table, AI inside branch protection |
+| 0:25 | [Lab 11 — PR Templates & AI-Assisted Review](../labs/lab-11-ai-assisted-review/README.md) — Tasks 1–6 (complete the rest as homework) |
+| 0:55 | Debrief: which planted flaws did the AI miss? |
+| 1:00 | End |
+
+---
+
 ## Homework / Self-Study Recommendations
 
 After Day 1:
@@ -94,7 +106,7 @@ After Day 1:
 - Finish Mini-Project 01
 
 After Day 2:
-- Take the 50-question quiz
+- Take the 55-question quiz
 - Attempt the practical assessment scenarios
 - Deploy the ecommerce-app to Render as the Lab 10 challenge task
 

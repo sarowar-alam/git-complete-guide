@@ -345,4 +345,4 @@ Railway also supports GitHub-connected deployments just like Render — connect 
 ---
 
 Previous: [Git Best Practices →](12-git-best-practices.md)
-Next: [Glossary →](glossary.md)
+Next: [AI-Assisted Pull Request Review →](14-ai-assisted-pr-review.md)

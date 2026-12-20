@@ -1,6 +1,6 @@
 # Documentation
 
-All 13 topic guides live here. Work through them in order — each one builds on the previous.
+All 14 topic guides live here. Work through them in order — each one builds on the previous.
 
 | # | Guide | What You'll Cover |
 |---|-------|-------------------|
@@ -15,8 +15,9 @@ All 13 topic guides live here. Work through them in order — each one builds on
 | 09 | [Tags & Releases](09-tags-and-releases.md) | Versioning your work with tags and GitHub releases |
 | 10 | [Advanced Git Operations](10-advanced-git-operations.md) | Cherry-pick, stash, bisect, reflog and more |
 | 11 | [History Management](11-history-management.md) | Squash, rewrite, recover lost commits |
-| 12 | [Git Best Practices](12-git-best-practices.md) | Commit standards, branch naming, PR etiquette |
+| 12 | [Git Best Practices](12-git-best-practices.md) | Commit standards, branch naming, PR templates, PR etiquette |
 | 13 | [Deploying with Git](13-deployment.md) | Push your project live with Render and Heroku |
+| 14 | [AI-Assisted Pull Request Review](14-ai-assisted-pr-review.md) | What to trust, what to check manually, keeping AI inside branch protection |
 | — | [Glossary](glossary.md) | Every Git term explained plainly |
 
 ---

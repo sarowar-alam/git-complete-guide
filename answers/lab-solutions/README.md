@@ -155,3 +155,24 @@ git push origin main
 ```
 
 **Rollback in Render UI:** Open your service → Deploys → find the last good deploy → click "Rollback to this deploy".
+
+---
+
+## Lab 11 — PR Templates & AI-Assisted Review
+
+**Planted flaws and the fix:**
+
+| # | Flaw | Why it matters | Fix |
+|---|------|----------------|-----|
+| 1 | Hardcoded `API_KEY` | Secrets in Git history must be rotated, not just deleted | `process.env.SEARCH_API_KEY` |
+| 2 | SQL built by string concatenation | SQL injection | Parameterised query (`$1` + values) |
+| 3 | `term.trimAll()` | Not a real String method, so it throws at runtime | `term.trim()` |
+| 4 | No discount cap | Breaks the 50% business rule in `README.md` | Throw `RangeError` above 50 |
+| 5 | Tests only check "not undefined" | Tests pass while the code is broken | Assert exact values and the error case |
+
+**Typical AI result:** flaws 1 and 2 are often flagged, 3 sometimes, 4 and 5 frequently missed. Record your own results; they vary by tool.
+
+**Template did not pre-fill?** It must be on `main`, in `.github/`, and the PR must not be created with `gh pr create --fill`.
+
+**Challenge 3 answer:** an AI "looks fine" comment is advisory and cannot block a merge. A required status check running a test that asserts the 50% cap did.
+

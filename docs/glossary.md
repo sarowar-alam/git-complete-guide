@@ -4,6 +4,9 @@ Git terms from A to Z, explained plainly.
 
 ---
 
+**AI Code Review**
+Automated review of a pull request by an AI tool (for example GitHub Copilot), posted as comments and suggested changes. It is advisory only: it cannot approve a PR or replace required human review. See: [AI-Assisted PR Review](14-ai-assisted-pr-review.md).
+
 **Annotated Tag**
 A tag that is a full Git object — it stores the tagger's name, email, date, and a message. Use these for releases. See also: Lightweight Tag.
 
@@ -33,6 +36,9 @@ When two branches modify the same part of the same file and Git can't automatica
 
 **CODEOWNERS**
 A special file (`.github/CODEOWNERS` or root `CODEOWNERS`) that maps file paths to required reviewers. When a PR touches those paths, the listed owners are automatically requested for review.
+
+**Conventional Commits**
+A commit message format `type(scope): description` (`feat`, `fix`, `docs`, ...). A `!` after the type or a `BREAKING CHANGE:` footer marks a breaking change. Maps to SemVer: `fix` = patch, `feat` = minor, breaking = major.
 
 **Detached HEAD**
 When `HEAD` points directly to a commit instead of a branch. This happens when you `git checkout <commit-hash>` or `git checkout <tag>`. Commits made in this state are not on any branch and can be lost.
@@ -99,6 +105,9 @@ The conventional name for the default remote — typically the repository you cl
 
 **Pull Request (PR)**
 A proposal to merge one branch into another, hosted on GitHub/GitLab/Bitbucket. The place where code review happens.
+
+**Pull Request Template**
+A Markdown file (`.github/pull_request_template.md` on the default branch) that GitHub uses to pre-fill the description of every new PR. It guides authors but does not enforce anything.
 
 **Push**
 Upload local commits to a remote repository.

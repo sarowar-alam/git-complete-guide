@@ -47,6 +47,25 @@ git commit -m "asdfgh"
 git commit -m "WIP"   # ← acceptable locally, never merge to main
 ```
 
+### Breaking Changes and Versioning
+
+Conventional Commits map directly to Semantic Versioning (see [Tags & Releases](09-tags-and-releases.md)):
+
+| Commit | Version bump |
+|--------|--------------|
+| `fix: ...` | PATCH (1.4.2 → 1.4.3) |
+| `feat: ...` | MINOR (1.4.2 → 1.5.0) |
+| `feat!: ...` or a `BREAKING CHANGE:` footer | MAJOR (1.4.2 → 2.0.0) |
+
+```bash
+# Two ways to flag a breaking change
+git commit -m "feat(api)!: remove v1 /login endpoint"
+
+git commit -m "feat(api): switch login to OAuth2" -m "BREAKING CHANGE: /login no longer accepts passwords"
+```
+
+> With squash merging, the PR title becomes the commit message on `main`. That is why PR titles use the same format as commits.
+
 ### Commit Small, Commit Often
 
 Each commit should represent one logical change. If you need "and" in your commit message, you probably have two commits.
@@ -144,6 +163,43 @@ Brief description of the change and why it was needed.
 - [ ] Docs updated if needed
 ```
 
+### Pull Request Templates
+
+Typing that structure by hand every time means people skip it. A **PR template** makes GitHub pre-fill the description box for every new pull request.
+
+| Location | Behaviour |
+|----------|-----------|
+| `.github/pull_request_template.md` | One default template (recommended starting point) |
+| `.github/PULL_REQUEST_TEMPLATE/` folder | Several templates, picked with `?template=name.md` in the PR URL |
+| Repository root or `docs/` | Also detected, but `.github/` keeps it out of the way |
+
+The template must exist on the repository's **default branch** to take effect.
+
+```markdown
+<!-- .github/pull_request_template.md -->
+## What changed and why
+
+## How to test
+1.
+
+## Risk and rollback
+What could break? How do we undo it (revert commit, feature flag)?
+
+## Checklist
+- [ ] PR title follows Conventional Commits
+- [ ] Tests added or updated, and passing
+- [ ] No secrets, tokens or personal data in the diff
+- [ ] Docs updated if behaviour changed
+- [ ] I reviewed my own diff before requesting review
+
+## AI assistance
+- [ ] No AI tools used
+- [ ] AI tools used (which, and for what?): ...
+- [ ] I read and understood every AI-generated line in this PR
+```
+
+Templates guide people; they do not enforce anything. To make a rule mandatory (reviews, passing CI), use [branch protection](08-branch-protection-security.md). For AI-related review practice, see [AI-Assisted Pull Request Review](14-ai-assisted-pr-review.md).
+
 **PR size:** keep PRs small. A PR over 400 changed lines is hard to review properly. Break large features into multiple PRs if possible.
 
 ---
@@ -240,6 +296,8 @@ safety check
 3. A PR has 1,200 changed lines across 15 files. What's the problem with this?
 4. You're on Windows and your teammate is on macOS. Their `.gitattributes` sets `eol=lf`. Why does this matter?
 5. Your CI/CD pipeline needs a GitHub token. Should you use your personal access token or create a dedicated one? Why?
+6. Which commit message triggers a MAJOR version bump: `fix: ...`, `feat: ...` or `feat!: ...`?
+7. Where must a PR template live, and on which branch, for GitHub to use it?
 
 ---
 

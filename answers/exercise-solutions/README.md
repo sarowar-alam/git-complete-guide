@@ -96,6 +96,24 @@ git push origin feature/your-change
 # open PR on GitHub from feature/your-change → upstream:main
 ```
 
+### Ex-04 — PR Template & AI Review Comments
+
+**Task 1:** the file must be at `.github/pull_request_template.md` on `main`.
+
+**Task 3:**
+
+| # | Decision | Reason |
+|---|----------|--------|
+| A | Accept | Correct: `<=` reads `items[items.length]` (undefined), causing a `TypeError`. Change to `<`. |
+| B | Dismiss (optional) | Pure naming preference, harmless either way. |
+| C | Verify first, then dismiss | `Array.prototype.sumBy` does not exist in JavaScript. This is a hallucinated API. |
+| D | Dismiss as evidence | The loop bug (A) is a crash, so "no issues" is already wrong. Silence or LGTM is not approval. |
+| E | Accept | Empty cart is a real edge case (expected total 0). |
+
+**Task 4 (examples):** negative or non-integer `qty`; money rounding (use integer cents); missing `price` field; whether a human approval and CI are required by branch protection.
+
+**Task 5:** e.g. `fix(cart): stop loop at items.length` and `test(cart): cover empty cart`. Tick "AI tools used" and "I read and understood every AI-generated line".
+
 ---
 
 ## Advanced

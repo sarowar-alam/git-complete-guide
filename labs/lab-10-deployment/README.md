@@ -365,4 +365,4 @@ Test: `curl https://ecommerce-app-demo.herokuapp.com/products`
 
 ---
 
-Previous: [Lab 09 →](../lab-09-history-recovery/README.md) · Back to [Labs index →](../README.md)
+Previous: [Lab 09 →](../lab-09-history-recovery/README.md) · Next: [Lab 11 →](../lab-11-ai-assisted-review/README.md) · Back to [Labs index →](../README.md)

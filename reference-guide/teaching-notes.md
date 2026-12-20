@@ -142,6 +142,8 @@ Observations, common mistakes, and discussion prompts for each topic area.
 
 **Quick exercise:** Show a git log with random messages ("stuff", "more stuff", "fix", "done") vs one with conventional commits. The improvement is obvious.
 
+**PR templates:** Show an empty PR description box, then the same box pre-filled from `.github/pull_request_template.md`. Stress that a template guides but does not enforce; branch protection enforces.
+
 ---
 
 ### docs/13 — Deployment
@@ -151,6 +153,18 @@ Observations, common mistakes, and discussion prompts for each topic area.
 **Common confusion:** "Does every push deploy?" — explain that auto-deploy is configured in Render settings, not Git. Show where to enable/disable it.
 
 **Demo flow:** Push a one-line change to the deployed site. Watch Render build and deploy in real time (usually ~30–60 seconds for a static site).
+
+---
+
+### docs/14 — AI-Assisted Pull Request Review
+
+**Key message:** AI review is a first pass, never the approver. It cannot satisfy required approvals, and "no comments" does not mean "no problems".
+
+**Live demo idea:** Run Lab 11's flawed `search.js` through an AI reviewer in front of the class. Ask students to predict first, then compare. Results vary by tool, so be ready to discuss both hits and misses.
+
+**Common mistake:** Bulk-accepting suggestions, or trusting an API the AI invented. Make students look up one suggested method in the official docs.
+
+**Caution:** Remind students never to paste real secrets or company code into AI tools. Copilot review availability depends on the plan; Lab 11 has a paste-the-diff fallback.
 
 ---
 

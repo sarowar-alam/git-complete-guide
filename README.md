@@ -38,6 +38,7 @@ This repository takes you from version control fundamentals all the way to deplo
 | 11 | History Management | [Read →](docs/11-history-management.md) | [Lab →](labs/lab-09-history-recovery/README.md) |
 | 12 | Git Best Practices | [Read →](docs/12-git-best-practices.md) | — |
 | 13 | Deploying with Git | [Read →](docs/13-deployment.md) | [Lab →](labs/lab-10-deployment/README.md) |
+| 14 | AI-Assisted Pull Request Review | [Read →](docs/14-ai-assisted-pr-review.md) | [Lab →](labs/lab-11-ai-assisted-review/README.md) |
 
 ---
 
@@ -46,13 +47,13 @@ This repository takes you from version control fundamentals all the way to deplo
 ```
 Git-Fundamentals/
 │
-├── docs/               # All 13 topic guides + glossary
+├── docs/               # All 14 topic guides + glossary
 ├── diagrams/           # Mermaid diagram source files
-├── labs/               # 10 hands-on labs (lab-01 → lab-10)
+├── labs/               # 11 hands-on labs (lab-01 → lab-11)
 ├── exercises/          # beginner / intermediate / advanced exercises
 ├── mini-projects/      # 3 end-to-end projects
 ├── sample-repositories/# ecommerce-app · company-website · microservice-platform
-├── assessments/        # Quiz (50 MCQs) · Practical · Interview questions
+├── assessments/        # Quiz (55 MCQs) · Practical · Interview questions
 ├── answers/            # All answer keys (check your work here)
 └── reference-guide/    # Lesson plan · Teaching notes · Demo guide
 ```
@@ -98,6 +99,7 @@ git config --global user.email "you@example.com"
 | lab-08 | Stash, reset, revert | Git Bash | No |
 | lab-09 | Reflog & bisect (history recovery) | Git Bash | No |
 | lab-10 | Deploy to Render | Git Bash | Yes (GitHub + Render) |
+| lab-11 | PR templates & AI-assisted review | Git Bash | Yes (GitHub) |
 
 ---
 
@@ -106,7 +108,7 @@ git config --global user.email "you@example.com"
 | Level | Exercises |
 |-------|-----------|
 | [Beginner](exercises/beginner/) | Init & commit · Branching basics · Simple merge |
-| [Intermediate](exercises/intermediate/) | Conflict resolution · Rebase workflow · Fork + PR flow |
+| [Intermediate](exercises/intermediate/) | Conflict resolution · Rebase workflow · Fork + PR flow · PR template & AI review |
 | [Advanced](exercises/advanced/) | Interactive rebase · Cherry-pick · Bisect debugging |
 
 ---
@@ -125,7 +127,7 @@ Three real-looking projects to practice branching, merging, and deployment on:
 
 ## Assessment
 
-- [Quiz — 50 Questions](assessments/quiz.md)
+- [Quiz — 55 Questions](assessments/quiz.md)
 - [Practical Assessment](assessments/practical-assessment.md)
 - [Interview Questions](assessments/interview-questions.md)
 - [All Answer Keys](answers/)

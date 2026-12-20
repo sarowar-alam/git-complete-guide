@@ -62,4 +62,12 @@ Suggested answers: [answers/assessment-solutions/interview-answers.md](../answer
 
 ---
 
+## Team Workflow & AI Questions
+
+**21.** What is a pull request template, where does it live, and what can it *not* do? How would you make a rule actually mandatory?
+
+**22.** Your team wants to start using AI-assisted PR review. How would you introduce it safely? What do you trust it for and what must humans still check?
+
+---
+
 *Answers: [answers/assessment-solutions/interview-answers.md](../answers/assessment-solutions/interview-answers.md)*

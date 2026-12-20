@@ -1,6 +1,6 @@
 # Practical Assessment
 
-20 scenario-based questions + 10 troubleshooting exercises.
+21 scenario-based questions + 10 troubleshooting exercises.
 
 Answers: [answers/assessment-solutions/practical-answers.md](../answers/assessment-solutions/practical-answers.md)
 
@@ -119,6 +119,11 @@ A developer committed a `.env` file containing an AWS access key 30 commits ago.
 
 ### S20 — Gitflow Release
 Your `develop` branch is ready for release. Describe the **complete GitFlow release process** from creating the release branch to having a tagged commit on `main` with all changes back-merged to `develop`. Include the exact commands.
+
+---
+
+### S21 — The AI-Approved PR
+A teammate's PR adds a discount function. Copilot's review says "Looks good, no issues found" and the CI is green. The team rule (in the README) is "maximum discount is 50%", but the function accepts any percentage, and the only test checks the result is not `undefined`. (a) Should this PR merge? (b) List four things a human reviewer must check. (c) Which branch protection settings stop a PR like this from merging on AI approval alone? (d) What would you add to the PR template to make this easier to catch?
 
 ---
 

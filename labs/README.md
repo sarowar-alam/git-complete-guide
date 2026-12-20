@@ -1,6 +1,6 @@
 # Labs
 
-Ten hands-on labs, each building on the last. Open Git Bash and work through them in order.
+Eleven hands-on labs, each building on the last. Open Git Bash and work through them in order.
 
 | Lab | Topic | Time | Internet needed? |
 |-----|-------|------|-----------------|
@@ -14,6 +14,7 @@ Ten hands-on labs, each building on the last. Open Git Bash and work through the
 | [lab-08](lab-08-stash-reset-revert/README.md) | Stash, reset, revert | ~30 min | No |
 | [lab-09](lab-09-history-recovery/README.md) | Reflog & bisect | ~30 min | No |
 | [lab-10](lab-10-deployment/README.md) | Deploy to Render | ~35 min | Yes (GitHub + Render) |
+| [lab-11](lab-11-ai-assisted-review/README.md) | PR templates & AI-assisted review | ~40 min | Yes (GitHub) |
 
 ---
 

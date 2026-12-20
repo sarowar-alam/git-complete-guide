@@ -13,6 +13,10 @@
 | 9 | B | 19 | C | 29 | C | 39 | B | 49 | C |
 | 10 | C | 20 | B | 30 | C | 40 | B | 50 | C |
 
+| Q | Answer | Q | Answer | Q | Answer | Q | Answer | Q | Answer |
+|---|--------|---|--------|---|--------|---|--------|---|--------|
+| 51 | B | 52 | C | 53 | A | 54 | D | 55 | B |
+
 ---
 
 ## Explanations for Tricky Questions
@@ -30,3 +34,11 @@
 **Q38 (C):** GitHub Free only supports branch protection on public repositories. To protect branches on private repos, you need GitHub Team ($4/user/month) or GitHub Enterprise.
 
 **Q49 (C):** Binary search of 1024 = $\log_2(1024) = 10$. Each bisect step eliminates half the remaining commits.
+
+**Q51 (B):** GitHub reads `.github/pull_request_template.md` from the default branch. Templates on other branches are ignored.
+
+**Q53 (A):** AI review (for example Copilot) is posted as comments. It cannot approve and does not count toward required approvals.
+
+**Q54 (D):** AI review is probabilistic and can miss real problems. Silence is not approval; required CI and human review are what protect `main`.
+
+**Q55 (B):** AI tools can invent methods and packages that do not exist. Check official documentation before accepting.
